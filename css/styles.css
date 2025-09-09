@@ -1,0 +1,180 @@
+/* ==============================
+   Variables
+================================= */
+:root {
+  --primary-color: #333;
+  --accent-color: #0066cc;
+  --bg-color: #f9f9f9;
+  --text-color: #222;
+  --font-family: Arial, sans-serif;
+}
+
+/* ==============================
+   Global Styles
+================================= */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family);
+  margin: 0;
+  background: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+/* Skip Link */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: var(--accent-color);
+  color: #fff;
+  padding: 8px;
+  z-index: 100;
+  text-decoration: none;
+}
+.skip-link:focus {
+  top: 0;
+}
+
+/* ==============================
+   Header
+================================= */
+header {
+  background: var(--primary-color);
+  color: #fff;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+}
+nav a {
+  color: #fff;
+  text-decoration: none;
+}
+nav a:focus,
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ==============================
+   Main Content
+================================= */
+main {
+  padding: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* About Section */
+#about {
+  margin-bottom: 3rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-direction: row-reverse; /* puts image on the right */
+}
+.profile-pic {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.about-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.about-text h2,
+.about-text p {
+  margin: 0;
+}
+
+/* Projects Section */
+#projects {
+  margin-top: 2rem;
+}
+#projects h2 {
+  margin-bottom: 1rem;
+}
+.project-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+.project-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.project-card h3 {
+  margin-top: 0;
+}
+.project-card a {
+  color: var(--accent-color);
+  font-weight: bold;
+  text-decoration: none;
+}
+.project-card a:hover,
+.project-card a:focus {
+  text-decoration: underline;
+}
+
+/* ==============================
+   Footer
+================================= */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: var(--primary-color);
+  color: #fff;
+  margin-top: 3rem;
+}
+footer a {
+  color: var(--accent-color);
+  text-decoration: none;
+}
+footer a:hover,
+footer a:focus {
+  text-decoration: underline;
+}
+
+/* ==============================
+   Hover Black Glow Effects
+================================= */
+
+/* Links (nav + footer + project links) */
+a:hover,
+a:focus {
+  text-shadow: 0 0 6px rgba(0, 0, 0, 0.8);
+  transition: text-shadow 0.3s ease;
+}
+
+/* Project Cards */
+.project-card:hover {
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.6);
+  transform: translateY(-3px);
+  transition: all 0.3s ease;
+}
+
+/* Profile Picture */
+.profile-pic:hover {
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.8);
+  transition: all 0.3s ease;
+}
